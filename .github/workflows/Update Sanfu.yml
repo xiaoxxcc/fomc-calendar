@@ -221,7 +221,7 @@ jobs:
               { name: '夫人', type: 'lunar', m: 3,  d: 9,  birth: 1987 },
               { name: '胥妈', type: 'lunar', m: 10, d: 24, birth: 1962 },
               { name: '胥爹', type: 'lunar', m: 4,  d: 24, birth: 1963 },
-              { name: 'Me',   type: 'lunar', m: 10, d: 29, birth: 1983 },
+              { name: 'Me ',   type: 'lunar', m: 10, d: 29, birth: 1983 },
               { name: '老妈', type: 'lunar', m: 12, d: 8,  birth: 1957 },
               { name: '夫人', type: 'solar', m: 4,  d: 6,  birth: 1987 }
           ];
