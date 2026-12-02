@@ -401,7 +401,7 @@ jobs:
           head -30 sanfu.ics
           echo ""
           echo "=== 生日事件预览 ==="
-          grep 'SUMMARY:夫人\|SUMMARY:胥妈\|SUMMARY:胥爹\|SUMMARY:Me\|SUMMARY:老妈' sanfu.ics || true
+          grep 'SUMMARY:夫人\|SUMMARY:胥妈\|SUMMARY:胥爹\|SUMMARY:Me \|SUMMARY:老妈' sanfu.ics || true
 
       - name: 5. 提交更新到仓库
         run: |
